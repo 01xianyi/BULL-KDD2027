@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+/data/*
+!/data/*.py
+/BULL_datasets.zip
+/outputs/
+/checkpoints/
+/dist/
+*.log
